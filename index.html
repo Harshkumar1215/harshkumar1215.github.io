@@ -4,102 +4,374 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Harsh Kumar - Official Developer Website</title>
+
+<title>Harsh Kumar | Official App Developer</title>
+
+<meta name="description" content="Official developer website of Harsh Kumar. Discover ReGet: Focus & App Blocker, designed to improve focus and productivity.">
+<meta name="theme-color" content="#071C18">
+
 <style>
 * {
+    margin: 0;
+    padding: 0;
     box-sizing: border-box;
 }
+
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
-    background: #f1f5f9;
-    color: #1e293b;
+    background: #071C18;
+    color: #ffffff;
+    line-height: 1.7;
 }
+
 header {
-    background: linear-gradient(135deg,#0f172a,#164e63);
-    color: white;
-    padding: 70px 20px;
-    text-align: center;
-}
-header h1 {
-    font-size: 42px;
-    margin: 0 0 15px;
-}
-main {
-    max-width: 1000px;
+    max-width: 1200px;
     margin: auto;
-    padding: 30px 20px;
+    padding: 25px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
 }
-.apps {
+
+.brand {
+    font-size: 23px;
+    font-weight: bold;
+    color: #6EE7B7;
+}
+
+header a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.hero {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(
+        ellipse at top,
+        #145C45,
+        #071C18 75%
+    );
+}
+
+.tag {
+    display: inline-block;
+    background: #ffffff12;
+    border: 1px solid #ffffff25;
+    color: #6EE7B7;
+    padding: 7px 20px;
+    border-radius: 50px;
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 9vw, 85px);
+    letter-spacing: -3px;
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: #6EE7B7;
+}
+
+.hero h2 {
+    font-size: 24px;
+    font-weight: normal;
+    margin-top: 12px;
+}
+
+.hero p {
+    max-width: 620px;
+    margin: 20px auto 30px;
+    color: #B5CEC5;
+}
+
+.download-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    background: #6EE7B7;
+    color: #071C18;
+    padding: 14px 28px;
+    border-radius: 15px;
+    text-decoration: none;
+    transition: 0.3s;
+    text-align: left;
+}
+
+.download-btn:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+.download-btn small {
+    display: block;
+    font-size: 11px;
+}
+
+.download-btn strong {
+    font-size: 21px;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 65px 20px;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #B5CEC5;
+    margin-bottom: 40px;
+}
+
+.features {
     display: grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    grid-template-columns:
+        repeat(auto-fit, minmax(250px, 1fr));
     gap: 20px;
 }
+
 .card {
-    background: white;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 5px 25px #00000008;
+    background: #ffffff08;
+    border: 1px solid #ffffff15;
+    border-radius: 22px;
+    padding: 28px;
+    transition: 0.3s;
 }
-.card h2 {
-    color: #164e63;
+
+.card:hover {
+    border-color: #6EE7B7;
+    transform: translateY(-5px);
 }
-.btn {
-    display: inline-block;
-    background: #0f766e;
-    color: white;
-    text-decoration: none;
-    padding: 12px 20px;
-    border-radius: 10px;
+
+.icon {
+    font-size: 32px;
+    margin-bottom: 15px;
 }
-footer {
+
+.card h3 {
+    color: #6EE7B7;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #B5CEC5;
+    font-size: 15px;
+}
+
+.about {
     text-align: center;
-    padding: 30px;
-    color: #64748b;
+    background: #102E25;
+    border-radius: 25px;
+    padding: 45px 25px;
 }
+
+.about p {
+    max-width: 650px;
+    margin: 15px auto;
+    color: #B5CEC5;
+}
+
+footer {
+    border-top: 1px solid #ffffff15;
+    padding: 35px 20px;
+    text-align: center;
+    color: #9DB7AE;
+    font-size: 14px;
+}
+
 footer a {
-    color: #0f766e;
+    display: inline-block;
+    color: #6EE7B7;
+    text-decoration: none;
+    margin: 10px;
+}
+
+@media(max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    .hero {
+        padding: 65px 20px;
+    }
+
+    .hero h2 {
+        font-size: 20px;
+    }
+
+    .container {
+        padding: 40px 20px;
+    }
 }
 </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Harsh Kumar</h1>
-    <p>Independent Mobile App Developer</p>
-    <p>Education | Productivity | Innovation</p>
+    <div class="brand">Harsh Kumar</div>
+    <a href="#about">About Developer</a>
 </header>
 
-<main>
-    <h2>My Applications</h2>
+<section class="hero">
 
-    <div class="apps">
-        <div class="card">
-            <h2>ReGet</h2>
-            <h3>Focus &amp; App Blocker</h3>
-            <p>Stay focused, reduce distractions
-            and build productive habits.</p>
-
-            <a class="btn"
-            href="https://play.google.com/store/apps/details?id=com.harsh.reget">
-            Google Play
-            </a>
-        </div>
-
-        <div class="card">
-            <h2>Vision Class</h2>
-            <h3>Learning &amp; Education</h3>
-            <p>Practice MCQs and prepare for
-            Bihar Board examinations.</p>
-        </div>
+    <div class="tag">
+        AVAILABLE ON GOOGLE PLAY
     </div>
-</main>
+
+    <h1>Re<span>Get</span></h1>
+
+    <h2>Focus &amp; App Blocker</h2>
+
+    <p>
+        Take control of your digital life.
+        Reduce distractions, improve concentration,
+        build better habits and make every minute count.
+    </p>
+
+    <a class="download-btn"
+       href="https://play.google.com/store/apps/details?id=com.harsh.reget"
+       target="_blank"
+       rel="noopener noreferrer">
+
+        <svg width="32" height="32"
+             viewBox="0 0 24 24"
+             fill="currentColor">
+            <path d="M4 3L21 12L4 21Z"/>
+        </svg>
+
+        <div>
+            <small>GET IT ON</small>
+            <strong>Google Play</strong>
+        </div>
+
+    </a>
+
+</section>
+
+<section class="container">
+
+    <h2 class="section-title">
+        Discover ReGet
+    </h2>
+
+    <p class="subtitle">
+        Designed to help you stay focused and productive.
+    </p>
+
+    <div class="features">
+
+        <div class="card">
+            <div class="icon">🎯</div>
+            <h3>Focus Timer</h3>
+            <p>
+                Manage your focus sessions and
+                make productive use of your time.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🛡️</div>
+            <h3>App Blocker</h3>
+            <p>
+                Reduce digital distractions and
+                concentrate on what matters.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📊</div>
+            <h3>Focus Analytics</h3>
+            <p>
+                Understand your focus habits
+                and track your productivity.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Study Planner</h3>
+            <p>
+                Organize your study sessions
+                and daily learning goals.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏆</div>
+            <h3>Leaderboard &amp; Leagues</h3>
+            <p>
+                Stay motivated throughout
+                your productivity journey.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⏳</div>
+            <h3>Focus Widgets</h3>
+            <p>
+                Personalize your productivity
+                experience with focus tools.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="container" id="about">
+
+    <div class="about">
+
+        <h2>About the Developer</h2>
+
+        <p>
+            Hi, I'm Harsh Kumar, an independent
+            mobile application developer focused on
+            building useful, innovative and
+            user-friendly digital experiences.
+        </p>
+
+        <p>
+            Productivity • Education • Innovation
+        </p>
+
+    </div>
+
+</section>
 
 <footer>
-    <p>Copyright 2026 Harsh Kumar</p>
-    <a href="app-ads.txt">
-        Authorized Advertising Sellers
-    </a>
+
+    <strong>Harsh Kumar</strong>
+
+    <p>Official App Developer Website</p>
+
+    <div>
+        <a href="https://play.google.com/store/apps/details?id=com.harsh.reget">
+            Google Play
+        </a>
+
+        <a href="https://github.com/Harshkumar1215">
+            GitHub
+        </a>
+
+        <a href="/app-ads.txt">
+            Authorized Advertising Sellers
+        </a>
+    </div>
+
+    <p>&copy; 2026 Harsh Kumar. All rights reserved.</p>
+
 </footer>
 
 </body>

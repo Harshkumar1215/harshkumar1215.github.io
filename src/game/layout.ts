@@ -138,10 +138,10 @@ export const roomLayouts: RoomLayout[] = [
     width: 20,
     depth: 8,
     openings: [
-      { side: "north", offset: 0 },
-      { side: "south", offset: -6.67 },
       { side: "south", offset: 0 },
-      { side: "south", offset: 6.67 },
+      { side: "north", offset: -6.67 },
+      { side: "north", offset: 0 },
+      { side: "north", offset: 6.67 },
     ],
     kind: "projects-lobby",
   },

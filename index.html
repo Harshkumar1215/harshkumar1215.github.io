@@ -1,378 +1,122 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>Harsh Kumar | Official App Developer</title>
-
-<meta name="description" content="Official developer website of Harsh Kumar. Discover ReGet: Focus & App Blocker, designed to improve focus and productivity.">
-<meta name="theme-color" content="#071C18">
-
-<style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-body {
-    font-family: Arial, sans-serif;
-    background: #071C18;
-    color: #ffffff;
-    line-height: 1.7;
-}
-
-header {
-    max-width: 1200px;
-    margin: auto;
-    padding: 25px 6%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.brand {
-    font-size: 23px;
-    font-weight: bold;
-    color: #6EE7B7;
-}
-
-header a {
-    color: #ffffff;
-    text-decoration: none;
-    font-size: 14px;
-}
-
-.hero {
-    text-align: center;
-    padding: 90px 20px;
-    background: radial-gradient(
-        ellipse at top,
-        #145C45,
-        #071C18 75%
-    );
-}
-
-.tag {
-    display: inline-block;
-    background: #ffffff12;
-    border: 1px solid #ffffff25;
-    color: #6EE7B7;
-    padding: 7px 20px;
-    border-radius: 50px;
-    font-size: 13px;
-    margin-bottom: 25px;
-}
-
-.hero h1 {
-    font-size: clamp(48px, 9vw, 85px);
-    letter-spacing: -3px;
-    line-height: 1.2;
-}
-
-.hero h1 span {
-    color: #6EE7B7;
-}
-
-.hero h2 {
-    font-size: 24px;
-    font-weight: normal;
-    margin-top: 12px;
-}
-
-.hero p {
-    max-width: 620px;
-    margin: 20px auto 30px;
-    color: #B5CEC5;
-}
-
-.download-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 14px;
-    background: #6EE7B7;
-    color: #071C18;
-    padding: 14px 28px;
-    border-radius: 15px;
-    text-decoration: none;
-    transition: 0.3s;
-    text-align: left;
-}
-
-.download-btn:hover {
-    background: #ffffff;
-    transform: translateY(-3px);
-}
-
-.download-btn small {
-    display: block;
-    font-size: 11px;
-}
-
-.download-btn strong {
-    font-size: 21px;
-}
-
-.container {
-    max-width: 1150px;
-    margin: auto;
-    padding: 65px 20px;
-}
-
-.section-title {
-    text-align: center;
-    font-size: 32px;
-    margin-bottom: 12px;
-}
-
-.subtitle {
-    text-align: center;
-    color: #B5CEC5;
-    margin-bottom: 40px;
-}
-
-.features {
-    display: grid;
-    grid-template-columns:
-        repeat(auto-fit, minmax(250px, 1fr));
-    gap: 20px;
-}
-
-.card {
-    background: #ffffff08;
-    border: 1px solid #ffffff15;
-    border-radius: 22px;
-    padding: 28px;
-    transition: 0.3s;
-}
-
-.card:hover {
-    border-color: #6EE7B7;
-    transform: translateY(-5px);
-}
-
-.icon {
-    font-size: 32px;
-    margin-bottom: 15px;
-}
-
-.card h3 {
-    color: #6EE7B7;
-    margin-bottom: 10px;
-}
-
-.card p {
-    color: #B5CEC5;
-    font-size: 15px;
-}
-
-.about {
-    text-align: center;
-    background: #102E25;
-    border-radius: 25px;
-    padding: 45px 25px;
-}
-
-.about p {
-    max-width: 650px;
-    margin: 15px auto;
-    color: #B5CEC5;
-}
-
-footer {
-    border-top: 1px solid #ffffff15;
-    padding: 35px 20px;
-    text-align: center;
-    color: #9DB7AE;
-    font-size: 14px;
-}
-
-footer a {
-    display: inline-block;
-    color: #6EE7B7;
-    text-decoration: none;
-    margin: 10px;
-}
-
-@media(max-width: 600px) {
-    header {
-        padding: 20px;
-    }
-
-    .hero {
-        padding: 65px 20px;
-    }
-
-    .hero h2 {
-        font-size: 20px;
-    }
-
-    .container {
-        padding: 40px 20px;
-    }
-}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="theme-color" content="#071311">
+    <meta name="description" content="Explore Harsh Kumar's connected 3D portfolio building.">
+    <title>HARSH KUMAR — 3D PORTFOLIO WORLD</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
 </head>
-
 <body>
+    <main id="game" aria-label="Harsh Kumar 3D Portfolio World">
+        <canvas id="world" aria-label="Interactive 3D building. Use WASD to walk, mouse to look, and E at a door."></canvas>
 
-<header>
-    <div class="brand">Harsh Kumar</div>
-    <a href="#about">About Developer</a>
-</header>
+        <header class="topbar">
+            <a class="brand" href="#" aria-label="Harsh Kumar portfolio home">
+                <span class="brand-mark">HK</span>
+                <span>HARSH KUMAR <small>3D PORTFOLIO WORLD</small></span>
+            </a>
+            <div class="location" aria-live="polite">
+                <span class="location-dot"></span>
+                <span id="current-section">Welcome</span>
+                <span class="location-divider">/</span>
+                <span id="current-room">Reception Lobby</span>
+            </div>
+            <div class="top-actions">
+                <button class="icon-button" id="sound-toggle" type="button" aria-pressed="false" title="Toggle ambient sound">SOUND OFF</button>
+                <button class="icon-button" id="help-toggle" type="button" aria-expanded="false">CONTROLS</button>
+            </div>
+        </header>
 
-<section class="hero">
+        <aside class="directory panel" aria-label="Building directory">
+            <div class="panel-heading">
+                <span>BUILDING DIRECTORY</span>
+                <span class="live-indicator">LIVE MAP</span>
+            </div>
+            <p class="directory-hint">Choose a destination to set a waypoint. Walk there to enter.</p>
+            <nav id="directory-list" aria-label="Portfolio sections"></nav>
+            <div class="map-legend"><span class="map-player"></span> YOU <span class="map-door"></span> DOOR</div>
+        </aside>
 
-    <div class="tag">
-        AVAILABLE ON GOOGLE PLAY
-    </div>
+        <section class="room-panel panel" id="room-panel" aria-live="polite" aria-label="Current room information">
+            <div class="panel-heading">
+                <span id="panel-kicker">WELCOME / RECEPTION</span>
+                <button class="close-panel" id="close-panel" type="button" aria-label="Close room information">×</button>
+            </div>
+            <div id="room-content"></div>
+        </section>
 
-    <h1>Re<span>Get</span></h1>
-
-    <h2>Focus &amp; App Blocker</h2>
-
-    <p>
-        Take control of your digital life.
-        Reduce distractions, improve concentration,
-        build better habits and make every minute count.
-    </p>
-
-    <a class="download-btn"
-       href="https://play.google.com/store/apps/details?id=com.harsh.reget"
-       target="_blank"
-       rel="noopener noreferrer">
-
-        <svg width="32" height="32"
-             viewBox="0 0 24 24"
-             fill="currentColor">
-            <path d="M4 3L21 12L4 21Z"/>
-        </svg>
-
-        <div>
-            <small>GET IT ON</small>
-            <strong>Google Play</strong>
+        <div class="door-prompt" id="door-prompt" role="status" aria-live="polite" hidden>
+            <span class="keycap">E</span>
+            <span id="door-prompt-text">ENTER ROOM</span>
         </div>
 
-    </a>
-
-</section>
-
-<section class="container">
-
-    <h2 class="section-title">
-        Discover ReGet
-    </h2>
-
-    <p class="subtitle">
-        Designed to help you stay focused and productive.
-    </p>
-
-    <div class="features">
-
-        <div class="card">
-            <div class="icon">🎯</div>
-            <h3>Focus Timer</h3>
-            <p>
-                Manage your focus sessions and
-                make productive use of your time.
-            </p>
+        <div class="waypoint" id="waypoint" hidden>
+            <span class="waypoint-mark">⌖</span>
+            <span id="waypoint-text">WAYPOINT SET</span>
+            <button type="button" id="clear-waypoint" aria-label="Clear waypoint">×</button>
         </div>
 
-        <div class="card">
-            <div class="icon">🛡️</div>
-            <h3>App Blocker</h3>
-            <p>
-                Reduce digital distractions and
-                concentrate on what matters.
-            </p>
+        <aside class="help-panel panel" id="help-panel" hidden>
+            <div class="panel-heading"><span>HOW TO EXPLORE</span><button class="close-panel" id="close-help" type="button" aria-label="Close controls">×</button></div>
+            <ul class="control-list">
+                <li><kbd>W A S D</kbd><span>Walk</span></li>
+                <li><kbd>SHIFT</kbd><span>Run</span></li>
+                <li><kbd>SPACE</kbd><span>Jump</span></li>
+                <li><kbd>DRAG</kbd><span>Rotate camera</span></li>
+                <li><kbd>E</kbd><span>Enter / open a nearby door</span></li>
+                <li><kbd>ESC</kbd><span>Release mouse camera</span></li>
+            </ul>
+            <p class="help-note">Use the directory to set a waypoint, then explore the connected building on foot.</p>
+        </aside>
+
+        <div class="mobile-controls" id="mobile-controls" aria-label="Mobile game controls">
+            <div class="joystick" id="joystick" role="application" aria-label="Movement joystick">
+                <span class="joystick-ring"></span>
+                <span class="joystick-knob" id="joystick-knob"></span>
+            </div>
+            <div class="mobile-actions">
+                <button type="button" class="mobile-action" id="mobile-run" aria-pressed="false">RUN</button>
+                <button type="button" class="mobile-action mobile-jump" id="mobile-jump">JUMP</button>
+                <button type="button" class="mobile-action mobile-enter" id="mobile-enter">ENTER</button>
+            </div>
         </div>
 
-        <div class="card">
-            <div class="icon">📊</div>
-            <h3>Focus Analytics</h3>
-            <p>
-                Understand your focus habits
-                and track your productivity.
-            </p>
+        <div class="start-overlay" id="start-overlay">
+            <div class="start-card">
+                <div class="start-monogram">HK</div>
+                <p class="eyebrow">A WALKABLE PORTFOLIO EXPERIENCE</p>
+                <h1><span class="animated-name">HARSH KUMAR</span><br><span class="title-muted">3D PORTFOLIO WORLD</span></h1>
+                <p class="start-copy">Explore a connected building, meet the work, and find your way through the rooms.</p>
+                <div class="start-meta"><span>DEVELOPER</span><span>BHAGALPUR, BIHAR</span><span>7 SECTIONS · 3 PROJECT ROOMS</span></div>
+                <button class="primary-button" id="start-button" type="button">ENTER THE BUILDING <span>↗</span></button>
+                <p class="start-controls">WASD to walk · Mouse to look · E to enter · Mobile joystick supported</p>
+            </div>
         </div>
 
-        <div class="card">
-            <div class="icon">📚</div>
-            <h3>Study Planner</h3>
-            <p>
-                Organize your study sessions
-                and daily learning goals.
-            </p>
+        <div class="loading-screen" id="loading-screen">
+            <span class="loader-mark">HK</span>
+            <span>BUILDING THE WORLD</span>
+            <div class="loading-track"><span></span></div>
         </div>
 
-        <div class="card">
-            <div class="icon">🏆</div>
-            <h3>Leaderboard &amp; Leagues</h3>
-            <p>
-                Stay motivated throughout
-                your productivity journey.
-            </p>
-        </div>
+        <dialog class="cv-dialog" id="cv-dialog" aria-label="CV preview">
+            <div class="cv-dialog-bar">
+                <span>HARSH KUMAR / CV PREVIEW</span>
+                <div>
+                    <a class="small-button" href="resume.html" download="Harsh-Kumar-CV.html">DOWNLOAD CV</a>
+                    <button class="close-panel" id="close-cv" type="button" aria-label="Close CV preview">×</button>
+                </div>
+            </div>
+            <iframe src="resume.html" title="Harsh Kumar resume preview"></iframe>
+        </dialog>
 
-        <div class="card">
-            <div class="icon">⏳</div>
-            <h3>Focus Widgets</h3>
-            <p>
-                Personalize your productivity
-                experience with focus tools.
-            </p>
-        </div>
-
-    </div>
-
-</section>
-
-<section class="container" id="about">
-
-    <div class="about">
-
-        <h2>About the Developer</h2>
-
-        <p>
-            Hi, I'm Harsh Kumar, an independent
-            mobile application developer focused on
-            building useful, innovative and
-            user-friendly digital experiences.
-        </p>
-
-        <p>
-            Productivity • Education • Innovation
-        </p>
-
-    </div>
-
-</section>
-
-<footer>
-
-    <strong>Harsh Kumar</strong>
-
-    <p>Official App Developer Website</p>
-
-    <div>
-        <a href="https://play.google.com/store/apps/details?id=com.harsh.reget">
-            Google Play
-        </a>
-
-        <a href="https://github.com/Harshkumar1215">
-            GitHub
-        </a>
-
-        <a href="/app-ads.txt">
-            Authorized Advertising Sellers
-        </a>
-    </div>
-
-    <p>&copy; 2026 Harsh Kumar. All rights reserved.</p>
-
-</footer>
-
+        <noscript><p class="noscript">This 3D portfolio requires JavaScript. Enable JavaScript to explore the building.</p></noscript>
+    </main>
+    <script type="module" src="script.js"></script>
 </body>
 </html>
